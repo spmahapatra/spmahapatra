@@ -20,6 +20,7 @@
 
 <!-- BLOG-POST-LIST:START -->
 - [Hosting Docker Images and OCI Helm Charts in AWS ECR: A Practical SRE Guide](https://spmahapatra.github.io/hosting-docker-images-and-oci-helm-charts-in-aws-ecr-a-practical-sre-guide) — 2026-12-01
+- [Standardizing Docker Compose V2 and Optimizing Dockerfiles with Multi-Stage Builds](https://spmahapatra.github.io/standardizing-docker-compose-v2-and-optimizing-dockerfiles-with-multi-stage-builds) — 2026-09-20
 - [Installing Docker Engine and Minikube on Debian-Based Linux: A Developer Guide](https://spmahapatra.github.io/installing-docker-engine-and-minikube-on-debian-based-linux-a-developer-guide) — 2026-08-23
 - [Complete Guide to Installing and Configuring Debian on WSL2 in Windows 11](https://spmahapatra.github.io/complete-guide-to-installing-and-configuring-debian-on-wsl2-in-windows-11) — 2026-05-04
 <!-- BLOG-POST-LIST:END -->
