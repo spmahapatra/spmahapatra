@@ -19,5 +19,5 @@
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Hosting Docker Images and OCI Helm Charts in AWS ECR: A Practical SRE Guide](https://spmahapatra.github.io/posts/hosting-docker-images-and-oci-helm-charts-in-aws-ecr-a-practical-sre-guide/) — 2026-12-01
+- [Hosting Docker Images and OCI Helm Charts in AWS ECR: A Practical SRE Guide](https://spmahapatra.github.io/hosting-docker-images-and-oci-helm-charts-in-aws-ecr-a-practical-sre-guide) — 2026-12-01
 <!-- BLOG-POST-LIST:END -->
