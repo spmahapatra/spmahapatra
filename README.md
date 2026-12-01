@@ -19,5 +19,6 @@
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Complete Guide to Installing and Configuring Debian on WSL2 in Windows 11](https://spmahapatra.github.io/complete-guide-to-installing-and-configuring-debian-on-wsl2-in-windows-11) — 2026-12-01
 - [Hosting Docker Images and OCI Helm Charts in AWS ECR: A Practical SRE Guide](https://spmahapatra.github.io/hosting-docker-images-and-oci-helm-charts-in-aws-ecr-a-practical-sre-guide) — 2026-12-01
 <!-- BLOG-POST-LIST:END -->
