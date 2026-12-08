@@ -19,7 +19,6 @@
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Architectural Overview & End-to-End Workflow: How Kubernetes, Filebeat, Logstash, and OpenSearch Work Together for Centralized Logging](https://spmahapatra.github.io/architectural-overview-end-to-end-workflow-how-kubernetes-filebeat-logstash-and-opensearch-work-) — 2026-12-08
 - [Hosting Docker Images and OCI Helm Charts in AWS ECR: A Practical SRE Guide](https://spmahapatra.github.io/hosting-docker-images-and-oci-helm-charts-in-aws-ecr-a-practical-sre-guide) — 2026-12-01
 - [Deep-Dive into the Rick & Morty API Service: Architecture, Caching, and Containerization](https://spmahapatra.github.io/deep-dive-into-the-rick-morty-api-service-architecture-caching-and-containerization) — 2026-11-16
 - [Standardizing Docker Compose V2 and Optimizing Dockerfiles with Multi-Stage Builds](https://spmahapatra.github.io/standardizing-docker-compose-v2-and-optimizing-dockerfiles-with-multi-stage-builds) — 2026-09-20
